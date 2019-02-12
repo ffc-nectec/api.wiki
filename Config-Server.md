@@ -6,6 +6,9 @@
   
 [Ref:https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart](https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart)
 
+## เพิ่ม System env.
+[![asciicast](https://asciinema.org/a/226917.svg)](https://asciinema.org/a/226917)
+
 ## การใส่ Login banner(คำขู่)
 [![asciicast](https://asciinema.org/a/226910.svg)](https://asciinema.org/a/226910)
 [Ref: https://www.techrepublic.com/article/how-to-harden-ubuntu-server-16-04-security-in-five-steps/](https://www.techrepublic.com/article/how-to-harden-ubuntu-server-16-04-security-in-five-steps/)
