@@ -10,5 +10,8 @@
 [![asciicast](https://asciinema.org/a/226910.svg)](https://asciinema.org/a/226910)
 [Ref: https://www.techrepublic.com/article/how-to-harden-ubuntu-server-16-04-security-in-five-steps/](https://www.techrepublic.com/article/how-to-harden-ubuntu-server-16-04-security-in-five-steps/)
 
+## Ubuntu disable root login.
+[![asciicast](https://asciinema.org/a/226911.svg)](https://asciinema.org/a/226911)
+
 ## การติดตั้ง MongoDB
 [![asciicast](https://asciinema.org/a/226609.svg)](https://asciinema.org/a/226609)
