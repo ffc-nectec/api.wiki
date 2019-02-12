@@ -13,5 +13,8 @@
 ## Ubuntu disable root login.
 [![asciicast](https://asciinema.org/a/226911.svg)](https://asciinema.org/a/226911)
 
+## การเปลี่ยนชื่อ hostname
+[![asciicast](https://asciinema.org/a/226912.svg)](https://asciinema.org/a/226912)
+
 ## การติดตั้ง MongoDB
 [![asciicast](https://asciinema.org/a/226609.svg)](https://asciinema.org/a/226609)
