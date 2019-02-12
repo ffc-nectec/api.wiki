@@ -16,5 +16,11 @@
 ## การเปลี่ยนชื่อ hostname
 [![asciicast](https://asciinema.org/a/226912.svg)](https://asciinema.org/a/226912)
 
+# Option
+
+## 
+[![asciicast](https://asciinema.org/a/226915.svg)](https://asciinema.org/a/226915)
+[Ref: https://superuser.com/questions/77617/how-can-i-create-a-non-login-user](https://superuser.com/questions/77617/how-can-i-create-a-non-login-user)
+
 ## การติดตั้ง MongoDB
 [![asciicast](https://asciinema.org/a/226609.svg)](https://asciinema.org/a/226609)
